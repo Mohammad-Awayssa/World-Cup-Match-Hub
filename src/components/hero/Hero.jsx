@@ -73,16 +73,13 @@ function HeroFixture({ match, multiple, language, locale, isArabic }) {
 
 /* ── 2030 Countdown Card ── */
 function Hero2030() {
+  const { t } = useLanguage();
   return (
     <div className="hero-fade-enter flex flex-col items-center text-center">
-      <div className="final-badge mb-4">
-        <span className="final-badge-text">🌍 NEXT WORLD CUP</span>
-      </div>
-
       <div className="mb-6 flex items-center justify-center gap-4">
         <span className="h-px w-8 bg-neon sm:w-12" />
         <p className="font-heading text-center text-xs font-black uppercase tracking-[.18em] text-neon">
-          Next World Cup
+          {t('home.nextWorldCup')}
         </p>
         <span className="h-px w-8 bg-neon sm:w-12" />
       </div>

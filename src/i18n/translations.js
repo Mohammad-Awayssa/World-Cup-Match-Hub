@@ -21,6 +21,7 @@ export const translations = {
     },
     home: {
       nextMatch: 'Next Match',
+      nextWorldCup: 'Next World Cup',
       nextMatches: 'Next Matches',
       matchInProgress: 'Match In Progress',
       matchesInProgress: 'Matches In Progress',
@@ -158,6 +159,7 @@ export const translations = {
     },
     home: {
       nextMatch: 'المباراة القادمة',
+      nextWorldCup: 'كأس العالم القادم',
       nextMatches: 'المباريات القادمة',
       matchInProgress: 'المباراة جارية الآن',
       matchesInProgress: 'المباريات جارية الآن',

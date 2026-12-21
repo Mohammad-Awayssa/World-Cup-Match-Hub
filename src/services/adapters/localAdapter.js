@@ -10,30 +10,9 @@ const getBaseMatches = () => mergeLiveMatches(matches, [], Date.now(), {
   inferScheduledStatus: false,
 });
 
-const getMatchesWithLiveData = async () => {
-  const fetchLiveScores = async (url) => {
-    const response = await fetch(url);
-    if (!response.ok) throw new Error(`Live scores returned ${response.status}`);
-    const data = await response.json();
-    if (!Array.isArray(data.matches) || !data.matches.length) {
-      throw new Error('Live scores returned no matches');
-    }
-    return data.matches;
-  };
-
-  const matchesFromLocalApi = await fetchLiveScores('/api/live-scores').catch(async () => {
-    if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
-      return fetchLiveScores('https://worldcupmatches.online/api/live-scores');
-    }
-    throw new Error('Live scores returned invalid data');
-  });
-
-  return mergeLiveMatches(matches, matchesFromLocalApi);
-};
-
 export const localAdapter = {
   getAllMatches: async () => clone(getBaseMatches()),
-  getLiveMatches: async () => clone(await getMatchesWithLiveData()),
+  getLiveMatches: async () => clone(getBaseMatches()),
   getScheduleMetadata: async () => clone({
     lastUpdated: matchesDocument.lastUpdated,
     source: matchesDocument.source,
