@@ -78,13 +78,9 @@ const buildBracketLayout = (matches, isRtl) => {
 
   bracketMatches.forEach((match) => {
     const currentChildNumbers = [match.homeTeam, match.awayTeam].map(extractWinnerMatchNumber);
-    const stageChildren = match.stage === 'Final'
-      ? bracketMatches.filter((candidate) => candidate.stage === 'Semi Finals').map((candidate) => candidate.matchNumber)
-      : [];
     const childNumbers = uniqueNumbers([
       ...currentChildNumbers,
       ...(baseChildrenByMatch.get(match.matchNumber) ?? []),
-      ...stageChildren,
     ]);
     const children = childNumbers
       .map((number) => byNumber.get(number))

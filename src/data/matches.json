@@ -16,12 +16,12 @@
       "group": "A",
       "stage": "Group Stage",
       "round": 1,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 2,
+      "awayScore": 0,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Mexico"
     },
     {
       "id": 2,
@@ -37,12 +37,12 @@
       "group": "A",
       "stage": "Group Stage",
       "round": 1,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 2,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "South Korea"
     },
     {
       "id": 3,
@@ -58,9 +58,9 @@
       "group": "B",
       "stage": "Group Stage",
       "round": 1,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
       "winner": null
@@ -79,12 +79,12 @@
       "group": "D",
       "stage": "Group Stage",
       "round": 1,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 4,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "USA"
     },
     {
       "id": 5,
@@ -100,9 +100,9 @@
       "group": "B",
       "stage": "Group Stage",
       "round": 1,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
       "winner": null
@@ -121,9 +121,9 @@
       "group": "C",
       "stage": "Group Stage",
       "round": 1,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
       "winner": null
@@ -142,12 +142,12 @@
       "group": "C",
       "stage": "Group Stage",
       "round": 1,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Scotland"
     },
     {
       "id": 8,
@@ -163,12 +163,12 @@
       "group": "D",
       "stage": "Group Stage",
       "round": 1,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 2,
+      "awayScore": 0,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Australia"
     },
     {
       "id": 9,
@@ -184,12 +184,12 @@
       "group": "E",
       "stage": "Group Stage",
       "round": 1,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 7,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Germany"
     },
     {
       "id": 10,
@@ -205,9 +205,9 @@
       "group": "F",
       "stage": "Group Stage",
       "round": 1,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 2,
+      "awayScore": 2,
       "homePenalties": null,
       "awayPenalties": null,
       "winner": null
@@ -226,12 +226,12 @@
       "group": "E",
       "stage": "Group Stage",
       "round": 1,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 0,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Côte d'Ivoire"
     },
     {
       "id": 12,
@@ -247,12 +247,12 @@
       "group": "F",
       "stage": "Group Stage",
       "round": 1,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 5,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Sweden"
     },
     {
       "id": 13,
@@ -268,9 +268,9 @@
       "group": "H",
       "stage": "Group Stage",
       "round": 1,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 0,
       "homePenalties": null,
       "awayPenalties": null,
       "winner": null
@@ -289,9 +289,9 @@
       "group": "G",
       "stage": "Group Stage",
       "round": 1,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
       "winner": null
@@ -310,9 +310,9 @@
       "group": "H",
       "stage": "Group Stage",
       "round": 1,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
       "winner": null
@@ -331,9 +331,9 @@
       "group": "G",
       "stage": "Group Stage",
       "round": 1,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 2,
+      "awayScore": 2,
       "homePenalties": null,
       "awayPenalties": null,
       "winner": null
@@ -352,12 +352,12 @@
       "group": "I",
       "stage": "Group Stage",
       "round": 1,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 3,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "France"
     },
     {
       "id": 18,
@@ -373,12 +373,12 @@
       "group": "I",
       "stage": "Group Stage",
       "round": 1,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 4,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Norway"
     },
     {
       "id": 19,
@@ -394,12 +394,12 @@
       "group": "J",
       "stage": "Group Stage",
       "round": 1,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 3,
+      "awayScore": 0,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Argentina"
     },
     {
       "id": 20,
@@ -415,12 +415,12 @@
       "group": "J",
       "stage": "Group Stage",
       "round": 1,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 3,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Austria"
     },
     {
       "id": 21,
@@ -436,9 +436,9 @@
       "group": "K",
       "stage": "Group Stage",
       "round": 1,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
       "winner": null
@@ -457,12 +457,12 @@
       "group": "L",
       "stage": "Group Stage",
       "round": 1,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 4,
+      "awayScore": 2,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "England"
     },
     {
       "id": 23,
@@ -478,12 +478,12 @@
       "group": "L",
       "stage": "Group Stage",
       "round": 1,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 0,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Ghana"
     },
     {
       "id": 24,
@@ -499,12 +499,12 @@
       "group": "K",
       "stage": "Group Stage",
       "round": 1,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 3,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Colombia"
     },
     {
       "id": 25,
@@ -520,9 +520,9 @@
       "group": "A",
       "stage": "Group Stage",
       "round": 2,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
       "winner": null
@@ -541,12 +541,12 @@
       "group": "B",
       "stage": "Group Stage",
       "round": 2,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 4,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Switzerland"
     },
     {
       "id": 27,
@@ -562,12 +562,12 @@
       "group": "B",
       "stage": "Group Stage",
       "round": 2,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 6,
+      "awayScore": 0,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Canada"
     },
     {
       "id": 28,
@@ -583,12 +583,12 @@
       "group": "A",
       "stage": "Group Stage",
       "round": 2,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 0,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Mexico"
     },
     {
       "id": 29,
@@ -604,12 +604,12 @@
       "group": "D",
       "stage": "Group Stage",
       "round": 2,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 2,
+      "awayScore": 0,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "USA"
     },
     {
       "id": 30,
@@ -625,12 +625,12 @@
       "group": "C",
       "stage": "Group Stage",
       "round": 2,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Morocco"
     },
     {
       "id": 31,
@@ -646,12 +646,12 @@
       "group": "C",
       "stage": "Group Stage",
       "round": 2,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 3,
+      "awayScore": 0,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Brazil"
     },
     {
       "id": 32,
@@ -667,12 +667,12 @@
       "group": "D",
       "stage": "Group Stage",
       "round": 2,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Paraguay"
     },
     {
       "id": 33,
@@ -688,12 +688,12 @@
       "group": "F",
       "stage": "Group Stage",
       "round": 2,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 5,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Netherlands"
     },
     {
       "id": 34,
@@ -709,12 +709,12 @@
       "group": "E",
       "stage": "Group Stage",
       "round": 2,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 2,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Germany"
     },
     {
       "id": 35,
@@ -730,9 +730,9 @@
       "group": "E",
       "stage": "Group Stage",
       "round": 2,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 0,
       "homePenalties": null,
       "awayPenalties": null,
       "winner": null
@@ -751,12 +751,12 @@
       "group": "F",
       "stage": "Group Stage",
       "round": 2,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 4,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Japan"
     },
     {
       "id": 37,
@@ -772,12 +772,12 @@
       "group": "H",
       "stage": "Group Stage",
       "round": 2,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 4,
+      "awayScore": 0,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Spain"
     },
     {
       "id": 38,
@@ -793,9 +793,9 @@
       "group": "G",
       "stage": "Group Stage",
       "round": 2,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 0,
       "homePenalties": null,
       "awayPenalties": null,
       "winner": null
@@ -814,9 +814,9 @@
       "group": "H",
       "stage": "Group Stage",
       "round": 2,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 2,
+      "awayScore": 2,
       "homePenalties": null,
       "awayPenalties": null,
       "winner": null
@@ -835,12 +835,12 @@
       "group": "G",
       "stage": "Group Stage",
       "round": 2,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 3,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Egypt"
     },
     {
       "id": 41,
@@ -856,12 +856,12 @@
       "group": "J",
       "stage": "Group Stage",
       "round": 2,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 2,
+      "awayScore": 0,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Argentina"
     },
     {
       "id": 42,
@@ -877,12 +877,12 @@
       "group": "I",
       "stage": "Group Stage",
       "round": 2,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 3,
+      "awayScore": 0,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "France"
     },
     {
       "id": 43,
@@ -898,12 +898,12 @@
       "group": "I",
       "stage": "Group Stage",
       "round": 2,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 3,
+      "awayScore": 2,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Norway"
     },
     {
       "id": 44,
@@ -919,12 +919,12 @@
       "group": "J",
       "stage": "Group Stage",
       "round": 2,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 2,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Algeria"
     },
     {
       "id": 45,
@@ -940,12 +940,12 @@
       "group": "K",
       "stage": "Group Stage",
       "round": 2,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 5,
+      "awayScore": 0,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Portugal"
     },
     {
       "id": 46,
@@ -961,9 +961,9 @@
       "group": "L",
       "stage": "Group Stage",
       "round": 2,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 0,
       "homePenalties": null,
       "awayPenalties": null,
       "winner": null
@@ -982,12 +982,12 @@
       "group": "L",
       "stage": "Group Stage",
       "round": 2,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Croatia"
     },
     {
       "id": 48,
@@ -1003,12 +1003,12 @@
       "group": "K",
       "stage": "Group Stage",
       "round": 2,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 0,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Colombia"
     },
     {
       "id": 49,
@@ -1024,12 +1024,12 @@
       "group": "B",
       "stage": "Group Stage",
       "round": 3,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 2,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Switzerland"
     },
     {
       "id": 50,
@@ -1045,12 +1045,12 @@
       "group": "B",
       "stage": "Group Stage",
       "round": 3,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 3,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Bosnia & Herzegovina"
     },
     {
       "id": 51,
@@ -1066,12 +1066,12 @@
       "group": "C",
       "stage": "Group Stage",
       "round": 3,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 3,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Brazil"
     },
     {
       "id": 52,
@@ -1087,12 +1087,12 @@
       "group": "C",
       "stage": "Group Stage",
       "round": 3,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 4,
+      "awayScore": 2,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Morocco"
     },
     {
       "id": 53,
@@ -1108,12 +1108,12 @@
       "group": "A",
       "stage": "Group Stage",
       "round": 3,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 3,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Mexico"
     },
     {
       "id": 54,
@@ -1129,12 +1129,12 @@
       "group": "A",
       "stage": "Group Stage",
       "round": 3,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 0,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "South Africa"
     },
     {
       "id": 55,
@@ -1150,12 +1150,12 @@
       "group": "E",
       "stage": "Group Stage",
       "round": 3,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 2,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Côte d'Ivoire"
     },
     {
       "id": 56,
@@ -1171,12 +1171,12 @@
       "group": "E",
       "stage": "Group Stage",
       "round": 3,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 2,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Ecuador"
     },
     {
       "id": 57,
@@ -1192,9 +1192,9 @@
       "group": "F",
       "stage": "Group Stage",
       "round": 3,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
       "winner": null
@@ -1213,12 +1213,12 @@
       "group": "F",
       "stage": "Group Stage",
       "round": 3,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 3,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Netherlands"
     },
     {
       "id": 59,
@@ -1234,12 +1234,12 @@
       "group": "D",
       "stage": "Group Stage",
       "round": 3,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 3,
+      "awayScore": 2,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Türkiye"
     },
     {
       "id": 60,
@@ -1255,9 +1255,9 @@
       "group": "D",
       "stage": "Group Stage",
       "round": 3,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 0,
       "homePenalties": null,
       "awayPenalties": null,
       "winner": null
@@ -1276,12 +1276,12 @@
       "group": "I",
       "stage": "Group Stage",
       "round": 3,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 4,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "France"
     },
     {
       "id": 62,
@@ -1297,12 +1297,12 @@
       "group": "I",
       "stage": "Group Stage",
       "round": 3,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 5,
+      "awayScore": 0,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Senegal"
     },
     {
       "id": 63,
@@ -1318,9 +1318,9 @@
       "group": "H",
       "stage": "Group Stage",
       "round": 3,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 0,
       "homePenalties": null,
       "awayPenalties": null,
       "winner": null
@@ -1339,12 +1339,12 @@
       "group": "H",
       "stage": "Group Stage",
       "round": 3,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Spain"
     },
     {
       "id": 65,
@@ -1360,9 +1360,9 @@
       "group": "G",
       "stage": "Group Stage",
       "round": 3,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
       "winner": null
@@ -1381,12 +1381,12 @@
       "group": "G",
       "stage": "Group Stage",
       "round": 3,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 5,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Belgium"
     },
     {
       "id": 67,
@@ -1402,12 +1402,12 @@
       "group": "L",
       "stage": "Group Stage",
       "round": 3,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 2,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "England"
     },
     {
       "id": 68,
@@ -1423,12 +1423,12 @@
       "group": "L",
       "stage": "Group Stage",
       "round": 3,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 2,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Croatia"
     },
     {
       "id": 69,
@@ -1444,9 +1444,9 @@
       "group": "K",
       "stage": "Group Stage",
       "round": 3,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 0,
       "homePenalties": null,
       "awayPenalties": null,
       "winner": null
@@ -1465,12 +1465,12 @@
       "group": "K",
       "stage": "Group Stage",
       "round": 3,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 3,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "DR Congo"
     },
     {
       "id": 71,
@@ -1486,9 +1486,9 @@
       "group": "J",
       "stage": "Group Stage",
       "round": 3,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 3,
+      "awayScore": 3,
       "homePenalties": null,
       "awayPenalties": null,
       "winner": null
@@ -1507,12 +1507,12 @@
       "group": "J",
       "stage": "Group Stage",
       "round": 3,
-      "status": "upcoming",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 3,
       "homePenalties": null,
       "awayPenalties": null,
-      "winner": null
+      "winner": "Argentina"
     },
     {
       "id": 73,

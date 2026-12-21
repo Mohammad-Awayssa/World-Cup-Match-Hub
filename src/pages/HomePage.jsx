@@ -1,4 +1,4 @@
-import { useState, useCallback, useMemo } from 'react';
+import { useState, useCallback, useEffect, useMemo } from 'react';
 import { ArrowRight, CalendarOff } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { Hero } from '../components/hero/Hero';
@@ -57,7 +57,11 @@ function hasFinalWinner(match) {
 
 /* ── Check if celebration was already shown ── */
 function wasCelebrationShown() {
-  return false;
+  try {
+    return localStorage.getItem(STORAGE_KEY) === 'true';
+  } catch {
+    return false;
+  }
 }
 
 export default function HomePage() {
@@ -105,6 +109,15 @@ export default function HomePage() {
 
   // Should we show the 2030 countdown?
   const show2030 = isFinalFinished && phase === 'done';
+
+  useEffect(() => {
+    if (phase !== 'celebrating') return;
+    try {
+      localStorage.setItem(STORAGE_KEY, 'true');
+    } catch {
+      // The celebration still works for this visit when storage is unavailable.
+    }
+  }, [phase]);
 
   if (error) return <main className="section-shell py-24 text-center text-red-300">{error}</main>;
   if (loading) return <HomeLoadingState multiple={nextMatches.length > 1} />;
